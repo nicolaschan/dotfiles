@@ -88,7 +88,7 @@
     blender
     carapace
     chromium
-    codex
+    pkgs-unstable.codex
     comma
     devenv
     # darktable
