@@ -87,6 +87,7 @@
     bat
     blender
     carapace
+    pkgs-unstable.chatgpt
     chromium
     pkgs-unstable.codex
     comma
