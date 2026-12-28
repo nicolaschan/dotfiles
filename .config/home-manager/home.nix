@@ -272,7 +272,7 @@
 
   programs.btop.enable = true;
   programs.ghostty = {
-    # package = ghostty.packages.${pkgs.stdenv.hostPlatform.system}.ghostty;
+    package = pkgs-unstable.ghostty;
     enable = true;
     settings = {
       font-size = 14;
